@@ -1,0 +1,56 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250904_140543",
+    "start_time": 1756983943.6951087,
+    "end_time": 1756984121.9155362,
+    "total_tasks": 3,
+    "successful_tasks": 3,
+    "failed_tasks": 0,
+    "total_response_length": 8317,
+    "domains_used": [
+      "physics",
+      "medicine"
+    ],
+    "avg_execution_time": 13.577783425649008,
+    "avg_words_per_second": 29.003919294175812,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Define the scope of analysis for pneumonia causes",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756984081.174183,
+      "end_time": 1756984101.7565188,
+      "success": true,
+      "error_message": null,
+      "response_length": 4298,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Review existing literature on pneumonia pathophysiology and etiological factors",
+      "domain": "physics",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756984101.7585206,
+      "end_time": 1756984102.0018437,
+      "success": true,
+      "error_message": null,
+      "response_length": 6,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Analyze the role of viral and bacterial pathogens in causing pneumonia",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756984102.0058455,
+      "end_time": 1756984121.9135368,
+      "success": true,
+      "error_message": null,
+      "response_length": 4013,
+      "classification_accuracy": true
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250903_200550",
+    "start_time": 1756919150.1247404,
+    "end_time": 1756919345.004411,
+    "total_tasks": 3,
+    "successful_tasks": 3,
+    "failed_tasks": 0,
+    "total_response_length": 7873,
+    "domains_used": [
+      "code",
+      "general",
+      "biology"
+    ],
+    "avg_execution_time": 13.274797519048056,
+    "avg_words_per_second": 40.879972621426006,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Research dietary modification options for celiac disease patients",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756919305.1710646,
+      "end_time": 1756919307.9999578,
+      "success": true,
+      "error_message": null,
+      "response_length": 617,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Analyze medication approaches for managing symptoms in celiac disease patients",
+      "domain": "code",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756919308.0019593,
+      "end_time": 1756919330.341743,
+      "success": true,
+      "error_message": null,
+      "response_length": 4261,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Investigate lifestyle changes that promote recovery and well-being in celiac disease patients",
+      "domain": "biology",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756919330.344453,
+      "end_time": 1756919345.0001688,
+      "success": true,
+      "error_message": null,
+      "response_length": 2995,
+      "classification_accuracy": true
+    }
+  ]
+}

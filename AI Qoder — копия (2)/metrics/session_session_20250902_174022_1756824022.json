@@ -1,0 +1,56 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250902_174022",
+    "start_time": 1756824022.4822783,
+    "end_time": 1756824120.294998,
+    "total_tasks": 3,
+    "successful_tasks": 3,
+    "failed_tasks": 0,
+    "total_response_length": 262,
+    "domains_used": [
+      "nature",
+      "history"
+    ],
+    "avg_execution_time": 0.7638442516326904,
+    "avg_words_per_second": 18.562410920862973,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Gather relevant scientific data on climate change effects on polar bears from reputable sources",
+      "domain": "nature",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756824117.9974651,
+      "end_time": 1756824118.936456,
+      "success": true,
+      "error_message": null,
+      "response_length": 171,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Analyze the impact of sea ice decline on polar bear habitats and hunting behaviors",
+      "domain": "nature",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756824118.9384563,
+      "end_time": 1756824119.9817128,
+      "success": true,
+      "error_message": null,
+      "response_length": 87,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Examine the effects of warmer temperatures on polar bear reproduction, survival rates, and population dynamics",
+      "domain": "history",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756824119.9837139,
+      "end_time": 1756824120.2929993,
+      "success": true,
+      "error_message": null,
+      "response_length": 4,
+      "classification_accuracy": true
+    }
+  ]
+}

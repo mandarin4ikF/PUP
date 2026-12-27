@@ -1,0 +1,80 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250904_152458",
+    "start_time": 1756988698.3438566,
+    "end_time": 1756988888.7733524,
+    "total_tasks": 5,
+    "successful_tasks": 5,
+    "failed_tasks": 0,
+    "total_response_length": 17372,
+    "domains_used": [
+      "medicine",
+      "code"
+    ],
+    "avg_execution_time": 18.751007556915283,
+    "avg_words_per_second": 38.24219730305338,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Изучить литературу о методах лечения целиации",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756988794.6073613,
+      "end_time": 1756988817.8633564,
+      "success": true,
+      "error_message": null,
+      "response_length": 4949,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Анализировать Router для обнаружения Pattern",
+      "domain": "code",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756988817.8653562,
+      "end_time": 1756988828.3911302,
+      "success": true,
+      "error_message": null,
+      "response_length": 2139,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Собрать источники информации о целиации и ее лечении",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756988828.3931305,
+      "end_time": 1756988853.1064079,
+      "success": true,
+      "error_message": null,
+      "response_length": 3856,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "4",
+      "description": "Выстроить схему сравнения способов лечения целиации",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756988853.1084063,
+      "end_time": 1756988877.5529006,
+      "success": true,
+      "error_message": null,
+      "response_length": 4080,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "5",
+      "description": "Анализировать результаты и выявлять Pattern",
+      "domain": "code",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756988877.5549002,
+      "end_time": 1756988888.3703973,
+      "success": true,
+      "error_message": null,
+      "response_length": 2348,
+      "classification_accuracy": true
+    }
+  ]
+}

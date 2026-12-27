@@ -1,0 +1,48 @@
+Задача: What is the capital of France?
+
+A classic question!
+
+To solve this problem, we'll create a simple Python program that will ask for the country and then provide the capital if it matches "France". We'll use object-oriented programming (OOP) to define classes for Country and Capital. We'll also follow PEP 8 and best practices.
+
+Here's the code:
+```python
+class Country:
+    def __init__(self, name):
+        self.name = name
+        self.capital = None
+
+    def set_capital(self, capital):
+        self.capital = capital
+
+    def get_capital(self):
+        return self.capital
+
+
+class Capital:
+    def __init__(self, city):
+        self.city = city
+
+
+def main():
+    countries = {
+        "France": Country("France").set_capital(Capital("Paris")),
+        "Germany": Country("Germany").set_capital(Capital("Berlin")),
+        # Add more countries as needed
+    }
+
+    country_name = input("Enter the country: ")
+
+    if country_name in countries:
+        capital = countries[country_name].get_capital()
+        print(f"The capital of {country_name} is {capital.city}.")
+    else:
+        print(f"Sorry, I don't know the capital of {country_name}.")
+
+if __name__ == "__main__":
+    main()
+```
+This program defines a `Country` class with attributes for its name and capital. The `Capital` class has an attribute for its city. In the `main` function, we create a dictionary of countries and their corresponding capitals. We then ask the user to enter a country, and if it matches one in our dictionary, we print out the capital. If not, we apologize.
+
+You can run this code and test it with different country names!
+
+Note: This is just a simple example, but you could easily expand this program to handle more countries or add additional functionality.

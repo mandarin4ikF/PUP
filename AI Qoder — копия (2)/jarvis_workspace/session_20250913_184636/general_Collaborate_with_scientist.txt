@@ -1,0 +1,36 @@
+Задача: Collaborate with scientist
+
+Цель проекта: Протестировать работу агентов.
+
+Моя задача: Collaborate with scientist (Агент: Scientific Agent) в рамках проекта "Тест агентов". В предыдущей задаче я создал простой анализ, использующий UniversalAgent для тестирования его функциональности. Теперь моя задача - взаимодействовать с научным агентом (Scientific Agent) для выполнения анализа в области науки.
+
+Вот мой план:
+
+1. Я создам класс ScientificAnalysis, который будет использовать ScientificAgent для выполнения анализа.
+2. Метод analyze() этого класса будет принимать список данных и вызывать метод analyze() ScientificAgent.
+3. Я создам экземпляр ScientificAgent и ScientificAnalysis и вызову метод run_analysis() для выполнения анализа.
+
+Код:
+```python
+class ScientificAnalysis:
+    def __init__(self, agent: ScientificAgent):
+        self.agent = agent
+
+    def run_analysis(self, data):
+        result = self.agent.analyze(data)
+        print(result)
+
+if __name__ == "__main__":
+    scientific_agent = ScientificAgent()
+    scientific_analysis = ScientificAnalysis(scientific_agent)
+    data = [
+        {"id": 1, "name": "John"},
+        {"id": 2, "name": "Jane"},
+        {"id": 3, "name": "Bob"}
+    ]
+    scientific_analysis.run_analysis(data)
+```
+Описание:
+В этом коде я создал класс ScientificAnalysis, который будет использовать ScientificAgent для выполнения анализа. Метод analyze() этого класса принимает список данных и вызывает метод analyze() ScientificAgent. В примере использования я создал экземпляр ScientificAgent и ScientificAnalysis и вызвал метод run_analysis() для выполнения анализа.
+
+В целом, моей задачи - создать основу для следующих задач проекта, таких как work with artistic agent (Агент: Artistic Agent) или mentor guidance (Агент: Mentor Agent).

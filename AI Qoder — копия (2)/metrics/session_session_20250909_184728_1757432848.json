@@ -1,0 +1,68 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250909_184728",
+    "start_time": 1757432848.808945,
+    "end_time": 1757433992.8534107,
+    "total_tasks": 4,
+    "successful_tasks": 4,
+    "failed_tasks": 0,
+    "total_response_length": 8739,
+    "domains_used": [
+      "poetry",
+      "general"
+    ],
+    "avg_execution_time": 84.7161015868187,
+    "avg_words_per_second": 5.1898683614227235,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Сбор идеи и концепции от Ученого, Наставника и Художника",
+      "domain": "poetry",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757433475.1131036,
+      "end_time": 1757433548.1652298,
+      "success": true,
+      "error_message": null,
+      "response_length": 2079,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Анализ опыта и требований от Ученого и Наставника",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757433548.1677732,
+      "end_time": 1757433633.3975062,
+      "success": true,
+      "error_message": null,
+      "response_length": 2250,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Создание концепт-артов от Художника",
+      "domain": "poetry",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757433633.3975062,
+      "end_time": 1757433713.763527,
+      "success": true,
+      "error_message": null,
+      "response_length": 2002,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "4",
+      "description": "Интеграция идей и концепций в единый план от Инженер-прагматика (меня)",
+      "domain": "poetry",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757433713.7655268,
+      "end_time": 1757433813.9820533,
+      "success": true,
+      "error_message": null,
+      "response_length": 2408,
+      "classification_accuracy": true
+    }
+  ]
+}

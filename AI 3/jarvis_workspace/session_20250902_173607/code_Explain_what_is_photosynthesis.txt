@@ -1,0 +1,64 @@
+Задача: Explain what is photosynthesis
+
+Here's a Python implementation of a Photosynthesis class that explains the process:
+
+```python
+class Photosynthesis:
+    """
+    A class representing the process of photosynthesis.
+
+    Attributes:
+        light_energy (int): The amount of energy received from light.
+        water (float): The amount of water involved in the process.
+        carbon_dioxide (float): The amount of CO2 involved in the process.
+        glucose (float): The amount of glucose produced as a result.
+    """
+
+    def __init__(self, light_energy: int, water: float, carbon_dioxide: float):
+        """
+        Initializes the photosynthesis process.
+
+        Args:
+            light_energy (int): The amount of energy received from light.
+            water (float): The amount of water involved in the process.
+            carbon_dioxide (float): The amount of CO2 involved in the process.
+        """
+        self.light_energy = light_energy
+        self.water = water
+        self.carbon_dioxide = carbon_dioxide
+        self.glucose = 0.0
+
+    def run_photosynthesis(self) -> float:
+        """
+        Runs the photosynthesis process and calculates the amount of glucose produced.
+
+        Returns:
+            The amount of glucose produced as a result.
+        """
+        if self.light_energy >= 100 and self.water >= 1.0 and self.carbon_dioxide >= 0.5:
+            # Calculate the amount of glucose produced based on light energy
+            self.glucose = (self.light_energy / 200) * self.water * self.carbon_dioxide
+        else:
+            print("Photosynthesis cannot be run due to insufficient resources.")
+
+        return self.glucose
+
+    def display_results(self) -> None:
+        """
+        Displays the results of the photosynthesis process.
+        """
+        if self.glucose > 0.0:
+            print(f"Glucose produced: {self.glucose:.2f} grams")
+        else:
+            print("Photosynthesis was not successful.")
+
+
+# Example usage
+photosyn = Photosynthesis(200, 1.5, 0.6)
+glucose_amount = photosyn.run_photosynthesis()
+photosyn.display_results()
+```
+
+This code defines a `Photosynthesis` class that represents the process of converting light energy into glucose through photosynthesis. The class has attributes for light energy, water, carbon dioxide, and glucose production.
+
+The `run_photosynthesis` method calculates the amount of glucose produced based on the input values, and the `display_results` method displays the results.

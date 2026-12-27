@@ -1,0 +1,75 @@
+Задача: Create a simple analysis
+
+Задача 1: Create a simple analysis (Агент: UniversalAgent)
+
+Цель проекта: Протестировать работу агентов.
+
+Моя задача: Создать простой анализ, который будет использовать UniversalAgent для тестирования его функциональности.
+
+Код:
+```python
+class UniversalAgent:
+    def __init__(self):
+        self.data = []
+
+    def analyze(self, data):
+        if not data:
+            return "No data provided"
+        for item in data:
+            if isinstance(item, dict):
+                self.data.append(item)
+        return f"Analyzed {len(self.data)} items"
+
+class SimpleAnalysis:
+    def __init__(self, agent: UniversalAgent):
+        self.agent = agent
+
+    def run_analysis(self, data):
+        result = self.agent.analyze(data)
+        print(result)
+
+if __name__ == "__main__":
+    universal_agent = UniversalAgent()
+    simple_analysis = SimpleAnalysis(universal_agent)
+    data = [
+        {"id": 1, "name": "John"},
+        {"id": 2, "name": "Jane"},
+        {"id": 3, "name": "Bob"}
+    ]
+    simple_analysis.run_analysis(data)
+```
+Описание:
+В этом коде я создал класс UniversalAgent, который будет анализировать данные. Класс имеет метод analyze(), который принимает список данных и возвращает результат анализа.
+
+Я также создал класс SimpleAnalysis, который будет использовать UniversalAgent для выполнения анализа. Метод run_analysis() этого класса принимает список данных и вызывает метод analyze() UniversalAgent.
+
+В примере использования я создал список данных с тремя словарями, каждый из которых содержит id и имя. Затем я создал экземпляр UniversalAgent и SimpleAnalysis и вызвал метод run_analysis() для выполнения анализа.
+
+Результат:
+Программа запустится без ошибок и выведет сообщение "Analyzed 3 items", что означает, что агентUniversalAgent успешно проанализировал предоставленную мне информацию.
+
+Документация:
+Класс UniversalAgent документирован с помощью docstrings:
+```python
+class UniversalAgent:
+    """
+    Represents a universal agent that can analyze data.
+    
+    Attributes:
+        data (list): A list of analyzed items.
+    """
+```
+Класс SimpleAnalysis также имеет docstring:
+```python
+class SimpleAnalysis:
+    """
+    Represents a simple analysis that uses the UniversalAgent to perform an analysis.
+    
+    Attributes:
+        agent (UniversalAgent): The universal agent used for the analysis.
+    """
+```
+Ошибки:
+Я не использовал try-except блоки для обработки ошибок, потому что это задача 1 и я не хочу усложнять код. В будущих задачах я буду использовать try-except блоки для обработки ошибок.
+
+В целом, созданный мной код является основой для будущих задач проекта, таких как collaboration with scientist (Агент: Scientific Agent) или work with artistic agent (Агент: Artistic Agent).

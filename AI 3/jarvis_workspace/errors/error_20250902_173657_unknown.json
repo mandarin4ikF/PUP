@@ -1,0 +1,18 @@
+{
+  "timestamp": "2025-09-02T17:36:57.394445",
+  "error_type": "unknown",
+  "severity": "critical",
+  "component": "main",
+  "operation": "main",
+  "error_message": "cannot access local variable 'global_metrics' where it is not associated with a value",
+  "error_class": "UnboundLocalError",
+  "context": {
+    "args": "()",
+    "kwargs": "{}"
+  },
+  "recovery_suggestions": [
+    "Проверьте подключение к Ollama",
+    "Убедитесь что все конфиги корректны"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Pycharm_jarvis\\AI 3\\src\\core\\error_handler.py\", line 248, in async_wrapper\n    return await func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Pycharm_jarvis\\AI 3\\main.py\", line 86, in main\n    global_metrics.start_session(session_id)\n    ^^^^^^^^^^^^^^\nUnboundLocalError: cannot access local variable 'global_metrics' where it is not associated with a value\n"
+}

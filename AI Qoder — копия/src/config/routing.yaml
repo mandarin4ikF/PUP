@@ -1,0 +1,12 @@
+# Модель, используемая для маршрутизации. Должна быть быстрой.
+router_model: "llama3"
+
+# Карта сопоставления сложности с моделями для выполнения задач
+complexity_map:
+   simple: "llama3"
+   medium: "llama3"
+   complex: "llama3"
+fallback_order:
+   - simple
+   - medium
+   - complex

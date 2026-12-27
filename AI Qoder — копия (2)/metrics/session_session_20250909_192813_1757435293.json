@@ -1,0 +1,105 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250909_192813",
+    "start_time": 1757435293.889043,
+    "end_time": 1757435691.9338875,
+    "total_tasks": 7,
+    "successful_tasks": 7,
+    "failed_tasks": 0,
+    "total_response_length": 20519,
+    "domains_used": [
+      "biology",
+      "engineering",
+      "general"
+    ],
+    "avg_execution_time": 17.548260961260116,
+    "avg_words_per_second": 33.061100334187024,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Research and create a comprehensive guide on synthetic biology and CRISPR for school students aged 12-16 years old",
+      "domain": "biology",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757435523.3652115,
+      "end_time": 1757435540.7322855,
+      "success": true,
+      "error_message": null,
+      "response_length": 4100,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Design and develop a list of safe and engaging experiments for school students aged 12-16 years old",
+      "domain": "engineering",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757435540.7342868,
+      "end_time": 1757435561.2155313,
+      "success": true,
+      "error_message": null,
+      "response_length": 4168,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Create step-by-step instructions for conducting biotech experiments in the classroom",
+      "domain": "engineering",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757435561.2175336,
+      "end_time": 1757435579.2416666,
+      "success": true,
+      "error_message": null,
+      "response_length": 3343,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "4",
+      "description": "Develop a list of necessary equipment and supplies required to launch the biotech club (budget: up to 50,000 RUB)",
+      "domain": "engineering",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757435579.243666,
+      "end_time": 1757435595.3921824,
+      "success": true,
+      "error_message": null,
+      "response_length": 2136,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "5",
+      "description": "Analyze legal restrictions and requirements for launching a biotech club in Russia",
+      "domain": "engineering",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757435595.3951821,
+      "end_time": 1757435611.9002469,
+      "success": true,
+      "error_message": null,
+      "response_length": 2202,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "6",
+      "description": "Design a teaching methodology for the school biotech club, including lesson plans and educational resources",
+      "domain": "engineering",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757435611.9018025,
+      "end_time": 1757435628.666413,
+      "success": true,
+      "error_message": null,
+      "response_length": 2239,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "7",
+      "description": "Create templates for student reports and presentations, as well as a presentation for school directors",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757435628.6684134,
+      "end_time": 1757435646.215597,
+      "success": true,
+      "error_message": null,
+      "response_length": 2331,
+      "classification_accuracy": true
+    }
+  ]
+}

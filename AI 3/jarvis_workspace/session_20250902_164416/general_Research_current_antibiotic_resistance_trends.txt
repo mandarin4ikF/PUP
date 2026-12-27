@@ -1,0 +1,3 @@
+Задача: Research current antibiotic resistance trends
+
+{ "type": 0, "data":{ "__model__": null, "task": "Research current antibiotic resistance trends", "prompt": "Analyze the latest reports and studies to determine the current state of antibiotic resistance globally. Provide a detailed overview of the most common resistant bacteria, the countries with the highest levels of resistance, and potential solutions to combat this growing threat." } }

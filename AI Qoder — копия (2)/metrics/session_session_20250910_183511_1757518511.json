@@ -1,0 +1,106 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250910_183511",
+    "start_time": 1757518511.4294057,
+    "end_time": 1757518882.9870815,
+    "total_tasks": 7,
+    "successful_tasks": 7,
+    "failed_tasks": 0,
+    "total_response_length": 19890,
+    "domains_used": [
+      "physics",
+      "medicine",
+      "biology",
+      "general"
+    ],
+    "avg_execution_time": 20.95361873081752,
+    "avg_words_per_second": 27.089313708682084,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Научная часть: физика и биология",
+      "domain": "biology",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757518688.1261241,
+      "end_time": 1757518706.3293514,
+      "success": true,
+      "error_message": null,
+      "response_length": 2668,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "7",
+      "description": "FAQ по этике",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757518706.3293514,
+      "end_time": 1757518728.9119294,
+      "success": true,
+      "error_message": null,
+      "response_length": 3280,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Инженерные решения: жильё, энергия",
+      "domain": "physics",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757518728.91393,
+      "end_time": 1757518752.4015422,
+      "success": true,
+      "error_message": null,
+      "response_length": 3028,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Социальная структура: правила, образование",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757518752.403541,
+      "end_time": 1757518774.6603403,
+      "success": true,
+      "error_message": null,
+      "response_length": 3020,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "4",
+      "description": "Экономика: финансирование, ресурсы",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757518774.6623387,
+      "end_time": 1757518796.7993789,
+      "success": true,
+      "error_message": null,
+      "response_length": 2995,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "5",
+      "description": "Презентация для инвесторов",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757518796.8013778,
+      "end_time": 1757518814.2725508,
+      "success": true,
+      "error_message": null,
+      "response_length": 2091,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "6",
+      "description": "Интерактивная карта колонии",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757518814.2745574,
+      "end_time": 1757518834.8114586,
+      "success": true,
+      "error_message": null,
+      "response_length": 2808,
+      "classification_accuracy": true
+    }
+  ]
+}

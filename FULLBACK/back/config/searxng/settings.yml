@@ -1,0 +1,39 @@
+# SearxNG настройки для JARVIS
+# Используем дефолтные настройки с минимальными изменениями
+
+use_default_settings: true
+
+server:
+  secret_key: "jarvis-secret-key-change-me-in-production"
+  limiter: false
+  image_proxy: true
+  http_protocol_version: "1.0"
+
+ui:
+  static_use_hash: true
+
+search:
+  safe_search: 0
+  autocomplete: "google"
+  default_lang: "auto"
+  formats:
+    - html
+    - json
+
+# Отключаем проблемные движки, остальные из дефолта
+enabled_plugins:
+  - 'Hash plugin'
+  - 'Self Information'
+  - 'Tracker URL remover'
+
+outgoing:
+  request_timeout: 5.0
+  max_request_timeout: 15.0
+
+engines:
+  - name: radio browser
+    disabled: true
+  - name: ahmia
+    disabled: true
+  - name: torch
+    disabled: true

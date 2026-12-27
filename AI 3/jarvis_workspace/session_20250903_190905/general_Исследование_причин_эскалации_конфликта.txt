@@ -1,0 +1,3 @@
+Задача: Исследование причин эскалации конфликта
+
+{ "title": "Universal Assistant", "description": "Assisting with research on the causes of conflict escalation" }

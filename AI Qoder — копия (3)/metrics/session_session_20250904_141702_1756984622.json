@@ -1,0 +1,56 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250904_141702",
+    "start_time": 1756984622.3571959,
+    "end_time": 1756984784.7953336,
+    "total_tasks": 3,
+    "successful_tasks": 3,
+    "failed_tasks": 0,
+    "total_response_length": 2803,
+    "domains_used": [
+      "biology",
+      "medicine"
+    ],
+    "avg_execution_time": 4.7638810475667315,
+    "avg_words_per_second": 15.446746065648117,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Familiarize with current diagnostic methods for celiac disease",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756984770.4964705,
+      "end_time": 1756984784.4021828,
+      "success": true,
+      "error_message": null,
+      "response_length": 2797,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Analyze the role of gut microbiome in celiac disease pathophysiology",
+      "domain": "biology",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756984784.4043968,
+      "end_time": 1756984784.6506143,
+      "success": true,
+      "error_message": null,
+      "response_length": 4,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Investigate the efficacy and safety of different treatment options (gluten-free diet, medications, lifestyle changes)",
+      "domain": "biology",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756984784.6526144,
+      "end_time": 1756984784.7923276,
+      "success": true,
+      "error_message": null,
+      "response_length": 2,
+      "classification_accuracy": true
+    }
+  ]
+}

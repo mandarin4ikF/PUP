@@ -1,0 +1,31 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250913_182748",
+    "start_time": 1757777268.225617,
+    "end_time": 1757777454.9522972,
+    "total_tasks": 1,
+    "successful_tasks": 1,
+    "failed_tasks": 0,
+    "total_response_length": 2118,
+    "domains_used": [
+      "general"
+    ],
+    "avg_execution_time": 12.118305683135986,
+    "avg_words_per_second": 34.95538164130387,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Integrate Scientific Idea with Pragmatic Approach",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757777402.0592682,
+      "end_time": 1757777414.177574,
+      "success": true,
+      "error_message": null,
+      "response_length": 2118,
+      "classification_accuracy": true
+    }
+  ]
+}

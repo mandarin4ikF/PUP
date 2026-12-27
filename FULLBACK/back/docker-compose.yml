@@ -1,0 +1,145 @@
+version: '3.8'
+
+services:
+  # ============================================
+  # PostgreSQL - База данных для Khoj
+  # ============================================
+  postgres:
+    image: pgvector/pgvector:pg15
+    container_name: jarvis-postgres
+    environment:
+      - POSTGRES_USER=khoj
+      - POSTGRES_PASSWORD=khoj_password
+      - POSTGRES_DB=khoj
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+    networks:
+      - jarvis-network
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U khoj" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # ============================================
+  # Khoj AI - Knowledge Base & Chat
+  # ============================================
+  khoj:
+    image: ghcr.io/khoj-ai/khoj:latest
+    container_name: jarvis-khoj
+    ports:
+      - "42110:42110"
+    volumes:
+      - khoj_data:/root/.khoj
+      - ./documents:/documents:ro # Монтируем документы для индексации
+    environment:
+      - KHOJ_ADMIN_EMAIL=${KHOJ_ADMIN_EMAIL:-admin@jarvis.local}
+      - KHOJ_ADMIN_PASSWORD=${KHOJ_ADMIN_PASSWORD:-jarvis123}
+      - KHOJ_DEBUG=${KHOJ_DEBUG:-false}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - OLLAMA_API_URL=http://host.docker.internal:11434
+      - POSTGRES_HOST=postgres
+      - POSTGRES_PORT=5432
+      - POSTGRES_USER=khoj
+      - POSTGRES_PASSWORD=khoj_password
+      - POSTGRES_DB=khoj
+      - DATABASE_URL=postgresql://khoj:khoj_password@postgres:5432/khoj
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    links:
+      - postgres
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - jarvis-network
+
+  # ============================================
+  # SearxNG - Meta Search Engine (for Perplexica)
+  # ============================================
+  searxng:
+    image: searxng/searxng:latest
+    container_name: jarvis-searxng
+    ports:
+      - "4000:8080"
+    volumes:
+      - ./config/searxng:/etc/searxng:rw
+    environment:
+      - SEARXNG_BASE_URL=http://localhost:4000/
+      - SEARXNG_SECRET=${SEARXNG_SECRET:-jarvis-secret-key-change-me}
+    restart: unless-stopped
+    networks:
+      - jarvis-network
+    dns:
+      - 8.8.8.8
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - SETGID
+      - SETUID
+
+  # ============================================
+  # Perplexica - AI-Powered Search
+  # ============================================
+  perplexica-backend:
+    image: itzcrazykns1337/perplexica-backend:main
+    container_name: jarvis-perplexica-backend
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./config/perplexica/config.toml:/home/perplexica/config.toml:ro
+      - perplexica_data:/home/perplexica/data
+    environment:
+      - SEARXNG_API_URL=http://searxng:8080
+      - OLLAMA_API_URL=http://host.docker.internal:11434
+      - MODEL_NAME=${PERPLEXICA_MODEL:-llama3}
+      - EMBEDDING_MODEL=${PERPLEXICA_EMBEDDING_MODEL:-nomic-embed-text}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      - searxng
+    restart: unless-stopped
+    networks:
+      - jarvis-network
+
+  perplexica-frontend:
+    image: itzcrazykns1337/perplexica-frontend:main
+    container_name: jarvis-perplexica-frontend
+    ports:
+      - "3005:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:3001
+      - NEXT_PUBLIC_WS_URL=ws://localhost:3001
+    depends_on:
+      - perplexica-backend
+    restart: unless-stopped
+    networks:
+      - jarvis-network
+
+  # ============================================
+  # Redis - For caching and session management
+  # ============================================
+  redis:
+    image: redis:alpine
+    container_name: jarvis-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+    networks:
+      - jarvis-network
+
+volumes:
+  khoj_data:
+  redis_data:
+  perplexica_data:
+  postgres_data:
+
+
+networks:
+  jarvis-network:
+    driver: bridge

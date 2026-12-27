@@ -1,0 +1,3 @@
+Задача: Research antibiotics used in treating pneumonia
+
+{ "research": "Antibiotics Used in Treating Pneumonia" }

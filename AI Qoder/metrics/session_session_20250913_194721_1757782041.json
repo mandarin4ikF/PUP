@@ -1,0 +1,43 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250913_194721",
+    "start_time": 1757782041.2901793,
+    "end_time": 1757782238.5020545,
+    "total_tasks": 2,
+    "successful_tasks": 2,
+    "failed_tasks": 0,
+    "total_response_length": 4238,
+    "domains_used": [
+      "general"
+    ],
+    "avg_execution_time": 13.708824753761292,
+    "avg_words_per_second": 31.527042920153995,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "2",
+      "description": "Resolve conflicts and select best ideas",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757782151.4466445,
+      "end_time": 1757782161.0757458,
+      "success": true,
+      "error_message": null,
+      "response_length": 1617,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "1",
+      "description": "Integrate initial plan with proposals from Scientist, Mentor, and Artist",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757782161.0782511,
+      "end_time": 1757782178.8667994,
+      "success": true,
+      "error_message": null,
+      "response_length": 2621,
+      "classification_accuracy": true
+    }
+  ]
+}

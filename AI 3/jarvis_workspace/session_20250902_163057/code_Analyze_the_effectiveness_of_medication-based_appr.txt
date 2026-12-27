@@ -1,0 +1,54 @@
+Задача: Analyze the effectiveness of medication-based approaches to treating celiac disease
+
+Here is a Python script that models the analysis of medication-based approaches to treating celiac disease:
+
+```python
+import random
+
+class Patient:
+    def __init__(self, name):
+        self.name = name
+        self.health_index = 100  # Initial health index (0-100)
+
+    def update_health(self, treatment_effectiveness):
+        if treatment_effectiveness < 50:  # No significant improvement
+            self.health_index -= 5
+        elif treatment_effectiveness >= 75:  # Significant improvement
+            self.health_index += 15
+
+class Medication:
+    def __init__(self, name, effectiveness):
+        self.name = name
+        self.effectiveness = effectiveness
+
+def simulate_treatment(patient, medication):
+    print(f"Patient {patient.name} is taking {medication.name}")
+    
+    for _ in range(12):  # Simulate treatment over a year (months)
+        patient.update_health(medication.effectiveness)
+        print(f"Health index after {patient.health_index}%")
+
+def main():
+    patients = [Patient("John"), Patient("Emily")]
+    medications = [
+        Medication("Gluten-free medication", 60),
+        Medication("Amino acid therapy", 75),
+        Medication("Dietary changes only", 30)
+    ]
+
+    for patient in patients:
+        print(f"Initial health index of {patient.name}: {patient.health_index}%")
+        
+        # Choose a random medication for the patient
+        chosen_medication = random.choice(medications)
+        simulate_treatment(patient, chosen_medication)
+
+if __name__ == "__main__":
+    main()
+```
+
+This script uses object-oriented programming (OOP) to define classes `Patient` and `Medication`. Each patient has a health index that can be updated based on the effectiveness of their treatment. The medication class represents different treatments for celiac disease, each with its own effectiveness.
+
+The `simulate_treatment` function simulates a year-long treatment process for a patient using a chosen medication. It prints out the initial and final health indices to show the effectiveness of the treatment.
+
+In the `main` function, we create two patients (John and Emily) and three medications (gluten-free medication, amino acid therapy, and dietary changes only). We then simulate each patient's treatment with one of the medications randomly selected.

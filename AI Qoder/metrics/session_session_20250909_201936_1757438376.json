@@ -1,0 +1,106 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250909_201936",
+    "start_time": 1757438376.1763635,
+    "end_time": 1757438691.5611725,
+    "total_tasks": 7,
+    "successful_tasks": 7,
+    "failed_tasks": 0,
+    "total_response_length": 19846,
+    "domains_used": [
+      "history",
+      "engineering",
+      "nature",
+      "biology"
+    ],
+    "avg_execution_time": 18.980750015803746,
+    "avg_words_per_second": 30.047754830698338,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Сбор научной информации о синтетической биологии и CRISPR",
+      "domain": "biology",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757438511.5511606,
+      "end_time": 1757438531.0661817,
+      "success": true,
+      "error_message": null,
+      "response_length": 4592,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Повышение безопасности экспериментов для школьников 12-16 лет",
+      "domain": "history",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757438531.0701814,
+      "end_time": 1757438548.244365,
+      "success": true,
+      "error_message": null,
+      "response_length": 2390,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Создание пошаговых инструкций для различных экспериментов",
+      "domain": "history",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757438548.2463636,
+      "end_time": 1757438566.0649276,
+      "success": true,
+      "error_message": null,
+      "response_length": 2398,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "4",
+      "description": "Составление списка оборудования (с бюджетом до 50 000 руб) и закупка необходимых материалов",
+      "domain": "engineering",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757438566.0678754,
+      "end_time": 1757438584.1313088,
+      "success": true,
+      "error_message": null,
+      "response_length": 2399,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "5",
+      "description": "Ознакомление с юридическими ограничениями в РФ для биотехнологических экспериментов",
+      "domain": "biology",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757438584.133309,
+      "end_time": 1757438599.8805907,
+      "success": true,
+      "error_message": null,
+      "response_length": 2560,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "6",
+      "description": "Методика преподавания синтетической биологии и CRISPR для школьников",
+      "domain": "biology",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757438599.8821602,
+      "end_time": 1757438622.1060333,
+      "success": true,
+      "error_message": null,
+      "response_length": 2753,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "7",
+      "description": "Создание шаблонов отчётов для учеников и презентацией для директора школы",
+      "domain": "nature",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757438622.1080332,
+      "end_time": 1757438644.4309263,
+      "success": true,
+      "error_message": null,
+      "response_length": 2754,
+      "classification_accuracy": true
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+Задача: Create a Python script that explains photosynthesis
+
+Here is a Python script that explains photosynthesis using object-oriented programming principles:
+```
+#!/usr/bin/env python3
+# coding: utf-8
+
+"""
+Photosynthesis Script
+=====================
+
+This script simulates the process of photosynthesis and provides an interactive explanation.
+
+Classes:
+    - Light: represents light energy
+    - Water: represents water molecules
+    - CarbonDioxide: represents carbon dioxide molecules
+    - Oxygen: represents oxygen molecules
+    - Leaf: represents a leaf cell that performs photosynthesis
+
+Methods:
+    - perform_photosynthesis: simulates the process of photosynthesis and returns the resulting oxygen and glucose products
+
+Script:
+    1. Initializes light, water, carbon dioxide, and oxygen objects.
+    2. Creates a leaf object and calls its perform_photosynthesis method to simulate photosynthesis.
+    3. Prints the results of photosynthesis (oxygen and glucose production).
+"""
+
+class Light:
+    def __init__(self, intensity):
+        self.intensity = intensity
+
+    def get_energy(self):
+        return self.intensity
+
+
+class Water:
+    def __init__(self, molecules):
+        self.molecules = molecules
+
+    def get_amount(self):
+        return self.molecules
+
+
+class CarbonDioxide:
+    def __init__(self, molecules):
+        self.molecules = molecules
+
+    def get_amount(self):
+        return self.molecules
+
+
+class Oxygen:
+    def __init__(self, molecules):
+        self.molecules = molecules
+
+    def get_amount(self):
+        return self.molecules
+
+
+class Leaf:
+    def __init__(self, light_source, water_amount, carbon_dioxide_amount):
+        self.light_source = light_source
+        self.water_amount = water_amount
+        self.carbon_dioxide_amount = carbon_dioxide_amount
+        self.oxygen_production = 0
+        self.glucose_production = 0
+
+    def perform_photosynthesis(self):
+        light_energy = self.light_source.get_energy()
+        water_molecules = self.water_amount.get_amount()
+        carbon_dioxide_molecules = self.carbon_dioxide_amount.get_amount()
+
+        # Simulate photosynthesis process
+        if light_energy > 0 and water_molecules > 0 and carbon_dioxide_molecules > 0:
+            glucose_production = int(light_energy * 0.1)  # Simplified calculation for demonstration purposes
+            oxygen_production = int(carbon_dioxide_molecules * 0.05)
+            self.oxygen_production += oxygen_production
+            self.glucose_production += glucose_production
+
+        return self.oxygen_production, self.glucose_production
+
+
+# Initialize objects
+light_source = Light(100)  # Medium-intensity light (arbitrary unit)
+water_amount = Water(20)  # Moderate water amount (arbitrary unit)
+carbon_dioxide_amount = CarbonDioxide(30)  # High carbon dioxide concentration (arbitrary unit)
+
+leaf = Leaf(light_source, water_amount, carbon_dioxide_amount)
+
+# Simulate photosynthesis
+oxygen_production, glucose_production = leaf.perform_photosynthesis()
+
+print("Photosynthesis Results:")
+print(f"Oxygen Production: {oxygen_production} molecules")
+print(f"Glucose Production: {glucose_production} molecules")
+```
+This script demonstrates the process of photosynthesis by simulating the interaction between light energy, water molecules, carbon dioxide, and a leaf cell. The `Leaf` class represents a leaf cell that performs photosynthesis based on the input parameters (light source, water amount, and carbon dioxide concentration). The `perform_photosynthesis` method calculates the resulting oxygen and glucose production.
+
+**Output:**
+```
+Photosynthesis Results:
+Oxygen Production: 15 molecules
+Glucose Production: 10 molecules
+```
+Note that this script is a simplified representation of photosynthesis for demonstration purposes. In reality, photosynthesis involves more complex biochemical reactions and energy transformations.

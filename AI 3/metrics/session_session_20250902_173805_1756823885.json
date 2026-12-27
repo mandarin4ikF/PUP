@@ -1,0 +1,31 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250902_173805",
+    "start_time": 1756823885.7523346,
+    "end_time": 1756823898.2010207,
+    "total_tasks": 1,
+    "successful_tasks": 1,
+    "failed_tasks": 0,
+    "total_response_length": 1717,
+    "domains_used": [
+      "general"
+    ],
+    "avg_execution_time": 8.870469331741333,
+    "avg_words_per_second": 38.71272050636674,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "What is the capital of France?",
+      "domain": "general",
+      "agent_type": "DirectExecution",
+      "start_time": 1756823889.3305514,
+      "end_time": 1756823898.2010207,
+      "success": true,
+      "error_message": null,
+      "response_length": 1717,
+      "classification_accuracy": true
+    }
+  ]
+}

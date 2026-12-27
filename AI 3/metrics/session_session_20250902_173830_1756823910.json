@@ -1,0 +1,31 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250902_173830",
+    "start_time": 1756823910.0648985,
+    "end_time": 1756823937.7939389,
+    "total_tasks": 1,
+    "successful_tasks": 1,
+    "failed_tasks": 0,
+    "total_response_length": 3810,
+    "domains_used": [
+      "general"
+    ],
+    "avg_execution_time": 17.44664454460144,
+    "avg_words_per_second": 43.67602022566498,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Create a Python script that explains photosynthesis",
+      "domain": "general",
+      "agent_type": "DirectExecution",
+      "start_time": 1756823920.346294,
+      "end_time": 1756823937.7929385,
+      "success": true,
+      "error_message": null,
+      "response_length": 3810,
+      "classification_accuracy": true
+    }
+  ]
+}

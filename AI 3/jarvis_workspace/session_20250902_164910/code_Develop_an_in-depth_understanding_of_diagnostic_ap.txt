@@ -1,0 +1,89 @@
+Задача: Develop an in-depth understanding of diagnostic approaches for pneumonia, including radiological and laboratory tests.
+
+Here's a Python implementation that simulates a diagnosis system for pneumonia:
+
+```python
+class Patient:
+    def __init__(self, name):
+        self.name = name
+        self.symptoms = []
+
+    def add_symptom(self, symptom):
+        self.symptoms.append(symptom)
+
+
+class Doctor:
+    def __init__(self):
+        self.diagnoses = {}
+
+    def diagnose(self, patient):
+        if not patient.symptoms:
+            return "Patient has no symptoms"
+
+        if any("fever" in symptom for symptom in patient.symptoms) and any(
+                "cough" in symptom for symptom in patient.symptoms
+        ):
+            return "Pneumonia suspected"
+        elif any("chest pain" in symptom for symptom in patient.symptoms):
+            return "Cardiac issue suspected"
+        else:
+            return "Unknown diagnosis"
+
+
+class XRay:
+    def __init__(self, image):
+        self.image = image
+
+    def analyze(self):
+        if "opacity" in self.image:
+            return "Pneumonia confirmed"
+        else:
+            return "No signs of pneumonia"
+
+
+class LabReport:
+    def __init__(self, results):
+        self.results = results
+
+    def analyze(self):
+        if any("leukocytosis" in result for result in self.results) and any(
+                "neutrophilia" in result for result in self.results
+        ):
+            return "Pneumonia likely"
+        else:
+            return "No signs of pneumonia"
+
+
+def main():
+    doctor = Doctor()
+    patient = Patient("John")
+    xray = XRay("Image of lung with opacity")
+    lab_report = LabReport(["Results show leukocytosis and neutrophilia"])
+
+    patient.add_symptom("Fever")
+    patient.add_symptom("Cough")
+
+    diagnosis = doctor.diagnose(patient)
+    print(f"Doctor's initial diagnosis: {diagnosis}")
+
+    xray_result = xray.analyze()
+    print(f"X-ray result: {xray_result}")
+
+    lab_result = lab_report.analyze()
+    print(f"Laboratory report result: {lab_result}")
+
+    final_diagnosis = doctor.diagnose(patient)
+    print(f"Final diagnosis: {final_diagnosis}")
+
+
+if __name__ == "__main__":
+    main()
+```
+
+This code defines classes to represent patients, doctors, X-ray images, and laboratory reports. It then simulates a diagnostic process by adding symptoms to a patient, analyzing an X-ray image, and interpreting the results of a laboratory report.
+
+The `Doctor` class uses the symptoms and radiological test results to make a diagnosis. The `XRay` class analyzes the X-ray image for signs of pneumonia, while the `LabReport` class interprets the laboratory test results.
+
+In the `main` function, we create instances of these classes, add symptoms to the patient, analyze the X-ray image and laboratory report, and finally make a diagnosis based on all available information. The output will indicate the doctor's initial and final diagnoses.
+
+This code demonstrates the principles of object-oriented programming (OOP), separation of concerns, error handling, documentation, and adherence to PEP 8 and Python best practices.

@@ -1,0 +1,55 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250904_145104",
+    "start_time": 1756986664.6529777,
+    "end_time": 1756986840.287392,
+    "total_tasks": 3,
+    "successful_tasks": 3,
+    "failed_tasks": 0,
+    "total_response_length": 13298,
+    "domains_used": [
+      "medicine"
+    ],
+    "avg_execution_time": 20.643173297246296,
+    "avg_words_per_second": 42.980610422317866,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Обзор литературы по целиакии и методам его лечения",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756986778.3503187,
+      "end_time": 1756986798.4336584,
+      "success": true,
+      "error_message": null,
+      "response_length": 4075,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Анализ сложности лечения целиакии в зависимости от формы заболевания",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756986798.434658,
+      "end_time": 1756986816.807673,
+      "success": true,
+      "error_message": null,
+      "response_length": 4134,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Сравнительный анализ различных способов лечения целиакии (например, диета, медикаменты, хирургия)",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756986816.809672,
+      "end_time": 1756986840.2828374,
+      "success": true,
+      "error_message": null,
+      "response_length": 5089,
+      "classification_accuracy": true
+    }
+  ]
+}

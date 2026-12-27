@@ -1,0 +1,65 @@
+Задача: Mentor guidance
+
+В ответе я shall demonstrate the mentor guidance approach, taking into account the specific task and the overall goal of the project.
+
+**Specific Task Resolution**
+
+The specific task is to create a simple analysis using the UniversalAgent. The goal is to test the functionality of the UniversalAgent by creating a simple analysis that uses this agent to analyze data.
+
+To resolve this task, I will use the UniversalAgent to create a simple analysis that analyzes a list of dictionaries representing individuals with their IDs and names. Here's an example code snippet:
+```python
+class UniversalAgent:
+    def __init__(self):
+        self.data = []
+
+    def analyze(self, data):
+        if not data:
+            return "No data provided"
+        for item in data:
+            if isinstance(item, dict):
+                self.data.append(item)
+        return f"Analyzed {len(self.data)} items"
+
+class SimpleAnalysis:
+    def __init__(self, agent: UniversalAgent):
+        self.agent = agent
+
+    def run_analysis(self, data):
+        result = self.agent.analyze(data)
+        print(result)
+
+if __name__ == "__main__":
+    universal_agent = UniversalAgent()
+    simple_analysis = SimpleAnalysis(universal_agent)
+    data = [
+        {"id": 1, "name": "John"},
+        {"id": 2, "name": "Jane"},
+        {"id": 3, "name": "Bob"}
+    ]
+    simple_analysis.run_analysis(data)
+```
+This code creates a UniversalAgent that can analyze a list of dictionaries. The SimpleAnalysis class uses this agent to perform the analysis and prints the result.
+
+**Connection to Previous Results**
+
+This task builds upon previous results by demonstrating the ability to use an artistic agent (UniversalAgent) to create a simple analysis. This shows how the UniversalAgent can be used as a tool for data analysis, which is important in various applications such as data science and machine learning.
+
+**Foundation for Next Tasks**
+
+This code provides a foundation for future tasks that involve using the UniversalAgent or creating more complex analyses using this agent. For example, future tasks could include:
+
+* Creating more complex analyses using the UniversalAgent
+* Using the UniversalAgent to analyze different types of data (e.g., images, audio)
+* Integrating the UniversalAgent with other AI/ML models or tools
+
+In conclusion, I have successfully resolved the specific task by creating a simple analysis using the UniversalAgent. This result builds upon previous tasks and provides a foundation for future tasks that involve using this agent.
+
+**Overall Project Goal**
+
+The overall goal of the project is to test the functionality of the UniversalAgent and demonstrate its capabilities in various applications. By completing this task, I have taken an important step towards achieving this goal.
+
+**Next Steps**
+
+The next steps would be to continue exploring the capabilities of the UniversalAgent and using it to create more complex analyses or integrate it with other AI/ML models or tools.
+
+Thank you for providing the context of my working memory. Based on the requirements, I will respond to the task at hand.

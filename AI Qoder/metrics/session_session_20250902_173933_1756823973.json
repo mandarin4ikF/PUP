@@ -1,0 +1,31 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250902_173933",
+    "start_time": 1756823973.388686,
+    "end_time": 1756824008.4811678,
+    "total_tasks": 1,
+    "successful_tasks": 1,
+    "failed_tasks": 0,
+    "total_response_length": 4319,
+    "domains_used": [
+      "general"
+    ],
+    "avg_execution_time": 19.861451625823975,
+    "avg_words_per_second": 43.49128232283295,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Create a detailed analysis of climate change effects on polar bears with multiple aspects",
+      "domain": "general",
+      "agent_type": "DirectExecution",
+      "start_time": 1756823988.6197162,
+      "end_time": 1756824008.4811678,
+      "success": true,
+      "error_message": null,
+      "response_length": 4319,
+      "classification_accuracy": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250907_172107",
+    "start_time": 1757254867.8703103,
+    "end_time": 1757254971.380207,
+    "total_tasks": 1,
+    "successful_tasks": 1,
+    "failed_tasks": 0,
+    "total_response_length": 2208,
+    "domains_used": [
+      "chemistry"
+    ],
+    "avg_execution_time": 14.369522094726562,
+    "avg_words_per_second": 30.731710984463554,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "2",
+      "description": "Graph Theory-based Visualization: Represent the complex relationships between factors causing SVO as a graph, allowing for easy visualization and exploration of the data.",
+      "domain": "chemistry",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757254956.9946828,
+      "end_time": 1757254971.364205,
+      "success": true,
+      "error_message": null,
+      "response_length": 2208,
+      "classification_accuracy": true
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Задача: Evaluate various pharmacological treatment options for pneumonia, considering factors such as antibiotic resistance and patient comorbidities.
+
+{}

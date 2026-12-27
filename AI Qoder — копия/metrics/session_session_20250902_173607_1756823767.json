@@ -1,0 +1,16 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250902_173607",
+    "start_time": 1756823767.095014,
+    "end_time": 1756823786.3201146,
+    "total_tasks": 0,
+    "successful_tasks": 0,
+    "failed_tasks": 0,
+    "total_response_length": 0,
+    "domains_used": [],
+    "avg_execution_time": 0,
+    "avg_words_per_second": 0,
+    "classification_accuracy": 0
+  },
+  "task_metrics": []
+}

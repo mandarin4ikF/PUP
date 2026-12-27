@@ -1,0 +1,3 @@
+Задача: Examine antibiotic resistance patterns and treatment outcomes
+
+{ "title":"Examining Antibiotic Resistance Patterns and Treatment Outcomes", "category":"microbiology", "description":null, "tags":["antibiotics","resistance","treatment"] }

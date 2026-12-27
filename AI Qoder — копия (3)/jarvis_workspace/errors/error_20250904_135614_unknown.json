@@ -1,0 +1,18 @@
+{
+  "timestamp": "2025-09-04T13:56:14.071156",
+  "error_type": "unknown",
+  "severity": "critical",
+  "component": "main",
+  "operation": "main",
+  "error_message": "name 'global_metrics' is not defined",
+  "error_class": "NameError",
+  "context": {
+    "args": "()",
+    "kwargs": "{}"
+  },
+  "recovery_suggestions": [
+    "Проверьте подключение к Ollama",
+    "Убедитесь что все конфиги корректны"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Pycharm_jarvis\\AI Qoder\\src\\core\\error_handler.py\", line 248, in async_wrapper\n    return await func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Pycharm_jarvis\\AI Qoder\\main.py\", line 87, in main\n    global_metrics.start_session(session_id)\n    ^^^^^^^^^^^^^^\nNameError: name 'global_metrics' is not defined\n"
+}

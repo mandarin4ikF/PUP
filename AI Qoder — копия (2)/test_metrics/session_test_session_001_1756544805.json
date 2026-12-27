@@ -1,0 +1,70 @@
+{
+  "session_metrics": {
+    "session_id": "test_session_001",
+    "start_time": 1756544805.383655,
+    "end_time": 1756544805.7858,
+    "total_tasks": 4,
+    "successful_tasks": 3,
+    "failed_tasks": 1,
+    "total_response_length": 188,
+    "domains_used": [
+      "general",
+      "poetry",
+      "code",
+      "biology"
+    ],
+    "avg_execution_time": 0.10053622722625732,
+    "avg_words_per_second": 124.6586333616646,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "task_1",
+      "description": "Создать калькулятор",
+      "domain": "code",
+      "agent_type": "CodeExpert",
+      "start_time": 1756544805.383655,
+      "end_time": 1756544805.4844053,
+      "success": true,
+      "error_message": null,
+      "response_length": 51,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "task_2",
+      "description": "Объяснить фотосинтез",
+      "domain": "biology",
+      "agent_type": "BiologyExpert",
+      "start_time": 1756544805.4844053,
+      "end_time": 1756544805.5847886,
+      "success": true,
+      "error_message": null,
+      "response_length": 70,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "task_3",
+      "description": "Написать стихотворение",
+      "domain": "poetry",
+      "agent_type": "PoetryAgent",
+      "start_time": 1756544805.5847886,
+      "end_time": 1756544805.6853364,
+      "success": true,
+      "error_message": null,
+      "response_length": 67,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "task_4",
+      "description": "Ошибочная задача",
+      "domain": "general",
+      "agent_type": "GeneralAgent",
+      "start_time": 1756544805.6853364,
+      "end_time": 1756544805.7858,
+      "success": false,
+      "error_message": "Не удалось выполнить задачу",
+      "response_length": 0,
+      "classification_accuracy": true
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250909_194310",
+    "start_time": 1757436190.5472002,
+    "end_time": 1757436561.913286,
+    "total_tasks": 9,
+    "successful_tasks": 9,
+    "failed_tasks": 0,
+    "total_response_length": 25577,
+    "domains_used": [
+      "general"
+    ],
+    "avg_execution_time": 19.195921262105305,
+    "avg_words_per_second": 30.07549942873216,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Osnovnoe rukovodstvo: teoriya i praktika",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757436342.226042,
+      "end_time": 1757436358.5627186,
+      "success": true,
+      "error_message": null,
+      "response_length": 3573,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Nauchnaya bazis: sinteticheskaya biologiya i CRISPR",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757436358.5647192,
+      "end_time": 1757436380.6836789,
+      "success": true,
+      "error_message": null,
+      "response_length": 3245,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Bezopasnye eksperimenty dlya shkolnikov (12-16 let)",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757436380.6846795,
+      "end_time": 1757436404.058645,
+      "success": true,
+      "error_message": null,
+      "response_length": 3245,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "4",
+      "description": "Pashagovyie instruktsii dlya realizatsii eksperimentov",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757436404.0606403,
+      "end_time": 1757436425.4094238,
+      "success": true,
+      "error_message": null,
+      "response_length": 2975,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "5",
+      "description": "Spisok oborudovaniya (budget 50,000 RUB)",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757436425.4114182,
+      "end_time": 1757436440.2837553,
+      "success": true,
+      "error_message": null,
+      "response_length": 2812,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "6",
+      "description": "Yuridicheskie ogranicheniya v RF",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757436440.2857559,
+      "end_time": 1757436460.0551708,
+      "success": true,
+      "error_message": null,
+      "response_length": 2571,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "7",
+      "description": "Metodika prepodavaniya i otchetnost dlya uchitelei",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757436460.057172,
+      "end_time": 1757436477.5647144,
+      "success": true,
+      "error_message": null,
+      "response_length": 2239,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "8",
+      "description": "Shabloni otchetei dlya shkolnikov",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757436477.5677142,
+      "end_time": 1757436496.7602675,
+      "success": true,
+      "error_message": null,
+      "response_length": 2486,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "9",
+      "description": "Prezentatsiya dlya direktora shkoly",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1757436496.7622674,
+      "end_time": 1757436515.0053258,
+      "success": true,
+      "error_message": null,
+      "response_length": 2431,
+      "classification_accuracy": true
+    }
+  ]
+}

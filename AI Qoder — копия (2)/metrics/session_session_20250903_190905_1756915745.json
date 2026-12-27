@@ -1,0 +1,55 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250903_190905",
+    "start_time": 1756915745.6560254,
+    "end_time": 1756915898.1276982,
+    "total_tasks": 3,
+    "successful_tasks": 3,
+    "failed_tasks": 0,
+    "total_response_length": 3238,
+    "domains_used": [
+      "general"
+    ],
+    "avg_execution_time": 7.204253911972046,
+    "avg_words_per_second": 26.518218189337368,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Обзор исторического контекста и геополитических факторов",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756915876.5089383,
+      "end_time": 1756915896.0568025,
+      "success": true,
+      "error_message": null,
+      "response_length": 2990,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Анализ военных стратегий и операций",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756915896.0588007,
+      "end_time": 1756915897.284809,
+      "success": true,
+      "error_message": null,
+      "response_length": 135,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Исследование причин эскалации конфликта",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756915897.2858086,
+      "end_time": 1756915898.1246977,
+      "success": true,
+      "error_message": null,
+      "response_length": 113,
+      "classification_accuracy": true
+    }
+  ]
+}

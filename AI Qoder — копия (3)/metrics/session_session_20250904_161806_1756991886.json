@@ -1,0 +1,68 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250904_161806",
+    "start_time": 1756991886.1143248,
+    "end_time": 1756992159.655051,
+    "total_tasks": 4,
+    "successful_tasks": 4,
+    "failed_tasks": 0,
+    "total_response_length": 17091,
+    "domains_used": [
+      "poetry",
+      "medicine"
+    ],
+    "avg_execution_time": 17.79884821176529,
+    "avg_words_per_second": 47.182061804605844,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Обзор литературы о методах лечения целиации",
+      "domain": "poetry",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756992059.7999861,
+      "end_time": 1756992071.191844,
+      "success": true,
+      "error_message": null,
+      "response_length": 2265,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Анализ эффективности Hyper-therapy (0.60) для лечения целиации",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756992071.1948426,
+      "end_time": 1756992088.7567885,
+      "success": true,
+      "error_message": null,
+      "response_length": 4232,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Анализ эффективности Enhanced-therapy (0.28, combined) для лечения целиации",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756992088.7587886,
+      "end_time": 1756992106.1398854,
+      "success": true,
+      "error_message": null,
+      "response_length": 4489,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "4",
+      "description": "Сравнительный анализ методов Hyper- и Enhanced-therapy для лечения целиации",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756992106.141885,
+      "end_time": 1756992131.0023773,
+      "success": true,
+      "error_message": null,
+      "response_length": 6105,
+      "classification_accuracy": true
+    }
+  ]
+}

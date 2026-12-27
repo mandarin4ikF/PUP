@@ -1,0 +1,31 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250904_132405",
+    "start_time": 1756981445.870369,
+    "end_time": 1756981518.0402048,
+    "total_tasks": 1,
+    "successful_tasks": 1,
+    "failed_tasks": 0,
+    "total_response_length": 5126,
+    "domains_used": [
+      "general"
+    ],
+    "avg_execution_time": 21.44289779663086,
+    "avg_words_per_second": 47.81070215990495,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "create a complex analysis of pneumonia treatment methonds",
+      "domain": "general",
+      "agent_type": "DirectExecution",
+      "start_time": 1756981496.597307,
+      "end_time": 1756981518.0402048,
+      "success": true,
+      "error_message": null,
+      "response_length": 5126,
+      "classification_accuracy": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250904_143157",
+    "start_time": 1756985517.7875118,
+    "end_time": 1756985606.4460697,
+    "total_tasks": 1,
+    "successful_tasks": 1,
+    "failed_tasks": 0,
+    "total_response_length": 5832,
+    "domains_used": [
+      "general"
+    ],
+    "avg_execution_time": 26.869319438934326,
+    "avg_words_per_second": 43.41010581421191,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "напиши сложную игру с интерфейсом и все на питоне",
+      "domain": "general",
+      "agent_type": "DirectExecution",
+      "start_time": 1756985579.5767503,
+      "end_time": 1756985606.4460697,
+      "success": true,
+      "error_message": null,
+      "response_length": 5832,
+      "classification_accuracy": true
+    }
+  ]
+}

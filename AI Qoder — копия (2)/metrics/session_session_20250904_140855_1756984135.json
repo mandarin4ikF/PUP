@@ -1,0 +1,31 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250904_140855",
+    "start_time": 1756984135.7500515,
+    "end_time": 1756984158.7285688,
+    "total_tasks": 1,
+    "successful_tasks": 1,
+    "failed_tasks": 0,
+    "total_response_length": 2986,
+    "domains_used": [
+      "general"
+    ],
+    "avg_execution_time": 15.761152744293213,
+    "avg_words_per_second": 37.89062955539428,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "СЃРѕР·РґР°Р№ РїСЂРѕСЃС‚РѕРµ РІРµР±-РїСЂРёР»РѕР¶РµРЅРёРµ РЅР° python flask",
+      "domain": "general",
+      "agent_type": "DirectExecution",
+      "start_time": 1756984142.9664152,
+      "end_time": 1756984158.727568,
+      "success": true,
+      "error_message": null,
+      "response_length": 2986,
+      "classification_accuracy": true
+    }
+  ]
+}

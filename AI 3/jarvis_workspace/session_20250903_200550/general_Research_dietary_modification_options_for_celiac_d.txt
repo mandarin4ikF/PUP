@@ -1,0 +1,3 @@
+Задача: Research dietary modification options for celiac disease patients
+
+{ "task": "Research dietary modification options for celiac disease patients", "steps": ["Determine the essential nutrients and food groups that need to be included in a gluten-free diet", "Identify common sources of gluten in foods and beverages", "Explore alternative grains and ingredients that can replace wheat, barley, and rye", "Analyze the role of cross-contamination in celiac disease and recommend ways to minimize it", "Discuss the importance of labeling and certification programs for gluten-free products", "Summarize the benefits and challenges of a gluten-free diet for patients with celiac disease"] }

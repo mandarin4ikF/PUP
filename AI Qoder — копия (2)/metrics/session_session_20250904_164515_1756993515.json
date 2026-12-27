@@ -1,0 +1,68 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250904_164515",
+    "start_time": 1756993515.1114573,
+    "end_time": 1756993754.4040437,
+    "total_tasks": 4,
+    "successful_tasks": 4,
+    "failed_tasks": 0,
+    "total_response_length": 19572,
+    "domains_used": [
+      "poetry",
+      "medicine"
+    ],
+    "avg_execution_time": 23.695670068264008,
+    "avg_words_per_second": 42.8369906858346,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Обзор литературы о целиакии и подходах к лечению",
+      "domain": "poetry",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756993616.657814,
+      "end_time": 1756993629.9995768,
+      "success": true,
+      "error_message": null,
+      "response_length": 3005,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Анализ эффективности традиционных методов лечения целиакии (например, диета Гласса)",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756993630.0015752,
+      "end_time": 1756993653.2798073,
+      "success": true,
+      "error_message": null,
+      "response_length": 5398,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Исследование новых методов лечения целиакии (например, иммунотерапия)",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756993653.2818074,
+      "end_time": 1756993674.9479876,
+      "success": true,
+      "error_message": null,
+      "response_length": 4990,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "4",
+      "description": "Сравнение результатов анализа с существующими клиническими рекомендациями и практикой",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756993674.949987,
+      "end_time": 1756993711.4464922,
+      "success": true,
+      "error_message": null,
+      "response_length": 6179,
+      "classification_accuracy": true
+    }
+  ]
+}

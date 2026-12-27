@@ -1,0 +1,3 @@
+Задача: Review various therapeutic options for pneumonia treatment (e.g. antibiotics, corticosteroids)
+
+{  }

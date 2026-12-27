@@ -1,0 +1,31 @@
+{
+  "session_metrics": {
+    "session_id": "test_session",
+    "start_time": 1756984382.0649135,
+    "end_time": 1756984382.0649135,
+    "total_tasks": 1,
+    "successful_tasks": 1,
+    "failed_tasks": 0,
+    "total_response_length": 13,
+    "domains_used": [
+      "general"
+    ],
+    "avg_execution_time": 0.0,
+    "avg_words_per_second": 0,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "test_task",
+      "description": "Test task description",
+      "domain": "general",
+      "agent_type": "TestAgent",
+      "start_time": 1756984382.0649135,
+      "end_time": 1756984382.0649135,
+      "success": true,
+      "error_message": null,
+      "response_length": 13,
+      "classification_accuracy": true
+    }
+  ]
+}

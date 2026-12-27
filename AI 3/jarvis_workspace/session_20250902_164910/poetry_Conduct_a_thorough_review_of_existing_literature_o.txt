@@ -1,0 +1,3 @@
+Задача: Conduct a thorough review of existing literature on pneumonia causes and symptoms.
+
+{ "title": "A Plague Within", "author": "Luminaria" }

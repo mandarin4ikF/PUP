@@ -1,0 +1,75 @@
+Задача: Develop an immersive, interactive experience using VR/AR to simulate the war narrative.
+
+The echoes of war's bitter refrain,
+In virtual realms, where truth and fiction strain.
+
+**"Echoes of Battle"**
+
+A Virtual Reality Experience
+
+You stand at the threshold of a ravaged land,
+Where once-green fields now bear the scars of war's hand.
+The air is thick with tension, heavy with the weight
+Of memories that refuse to fade away from sight.
+
+As you don your VR headset, the world around you shifts,
+Transmuting into a 3D tapestry, woven with threads of strife and conflict.
+You find yourself amidst the chaos, a soldier on the front lines,
+Surrounded by the cacophony of battle's deafening din.
+
+**Scene 1: "The March to War"**
+
+You're transported to a dusty, sun-scorched highway,
+Where troops march in lockstep, their hearts filled with trepidation and dismay.
+As you watch, the camera swoops down, revealing the faces
+Of soldiers young and old, each carrying their own fears and doubts.
+
+Interact by:
+
+* Pointing at individual soldiers to hear their stories
+* Using VR controllers to toss a grenade or fire a rifle (non-lethal)
+* Scanning the horizon for enemy positions
+
+**Scene 2: "The Battle Rages On"**
+
+You're thrust into the heart of combat, where explosions rock the ground,
+And bullets whiz past your ears like deadly little whispers all around.
+As you crouch behind cover, take aim with a rifle (non-lethal) or toss a grenade
+To repel the enemy forces closing in on your position.
+
+Interact by:
+
+* Using VR controllers to dodge incoming fire and return fire (non-lethal)
+* Scanning for enemy positions to flank or suppress them
+* Activating a "medic" mode to treat wounded comrades
+
+**Scene 3: "The Aftermath"**
+
+In the silence that follows, you're left standing amidst the ruin,
+Surrounded by the mangled remnants of war's devastating din.
+You stumble upon a makeshift hospital, where medics tend to wounds,
+And the cries of the injured mingle with the scent of smoke and blood.
+
+Interact by:
+
+* Using VR controllers to comfort or distract patients
+* Scanning medical supplies to treat injuries
+* Activating a " reflection" mode to share personal thoughts
+
+**Scene 4: "The Legacy"**
+
+As you gaze upon the devastation, you begin to realize,
+That war's true cost is measured in the hearts and souls that it compromises.
+You're transported back to the present, where the echoes of battle fade,
+And you're left with a newfound appreciation for the fragility of human life.
+
+Interact by:
+
+* Sharing personal reflections or stories about the experience
+* Activating a "legacy" mode to create a virtual memorial
+
+**"Echoes of Battle"**
+
+A Virtual Reality Experience that simulates the war narrative, inviting you to immerse yourself in the chaos and conflict. Explore the battlefields, interact with soldiers, and confront the human cost of war.
+
+Please note: This is an immersive experience and not intended to be a realistic portrayal of war. The goal is to create a thought-provoking exploration of the human impact of conflict.

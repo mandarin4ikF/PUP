@@ -1,0 +1,69 @@
+{
+  "session_metrics": {
+    "session_id": "session_20250904_154229",
+    "start_time": 1756989749.4428618,
+    "end_time": 1756989952.3276167,
+    "total_tasks": 4,
+    "successful_tasks": 4,
+    "failed_tasks": 0,
+    "total_response_length": 14258,
+    "domains_used": [
+      "medicine",
+      "general",
+      "code"
+    ],
+    "avg_execution_time": 14.674480617046356,
+    "avg_words_per_second": 48.064437081706885,
+    "classification_accuracy": 100.0
+  },
+  "task_metrics": [
+    {
+      "task_id": "1",
+      "description": "Review existing research on celiac disease diagnosis and treatment options",
+      "domain": "general",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756989850.880058,
+      "end_time": 1756989863.519537,
+      "success": true,
+      "error_message": null,
+      "response_length": 3149,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "2",
+      "description": "Analyze the complexity of treatment methods, considering multiple tiers of fallback",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756989863.521538,
+      "end_time": 1756989882.7838962,
+      "success": true,
+      "error_message": null,
+      "response_length": 4990,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "3",
+      "description": "Assess the efficacy of different treatment approaches (e.g., gluten-free diet, medication)",
+      "domain": "code",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756989882.7855625,
+      "end_time": 1756989893.791701,
+      "success": true,
+      "error_message": null,
+      "response_length": 2382,
+      "classification_accuracy": true
+    },
+    {
+      "task_id": "4",
+      "description": "Evaluate the role of hyper- and enhanced reasoning in decision-making for celiac disease treatment",
+      "domain": "medicine",
+      "agent_type": "UniversalAgent",
+      "start_time": 1756989893.793701,
+      "end_time": 1756989909.5836477,
+      "success": true,
+      "error_message": null,
+      "response_length": 3737,
+      "classification_accuracy": true
+    }
+  ]
+}

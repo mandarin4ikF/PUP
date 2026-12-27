@@ -1,0 +1,390 @@
+[12:00:12.530629] WARNING  khoj.routers.email: RESEND_API_KEY not    email.py:23
+                           set - email sending disabled                         
+[12:00:12.584520] INFO     khoj: 🚒 Initializing Khoj v1.42.10       main.py:133
+[12:00:12.585630] INFO     khoj: 📦 Initializing DB:                 main.py:134
+                           Operations to perform:                               
+                             Apply all migrations: admin, auth,                 
+                           contenttypes, database,                              
+                           django_apscheduler, sessions                         
+                           Running migrations:                                  
+                             Applying contenttypes.0001_initial...              
+                           OK                                                   
+                             Applying                                           
+                           contenttypes.0002_remove_content_type_nam            
+                           e... OK                                              
+                             Applying auth.0001_initial... OK                   
+                             Applying                                           
+                           auth.0002_alter_permission_name_max_lengt            
+                           h... OK                                              
+                             Applying                                           
+                           auth.0003_alter_user_email_max_length...             
+                           OK                                                   
+                             Applying                                           
+                           auth.0004_alter_user_username_opts... OK             
+                             Applying                                           
+                           auth.0005_alter_user_last_login_null...              
+                           OK                                                   
+                             Applying                                           
+                           auth.0006_require_contenttypes_0002... OK            
+                             Applying                                           
+                           auth.0007_alter_validators_add_error_mess            
+                           ages... OK                                           
+                             Applying                                           
+                           auth.0008_alter_user_username_max_length.            
+                           .. OK                                                
+                             Applying                                           
+                           auth.0009_alter_user_last_name_max_length            
+                           ... OK                                               
+                             Applying                                           
+                           auth.0010_alter_group_name_max_length...             
+                           OK                                                   
+                             Applying                                           
+                           auth.0011_update_proxy_permissions... OK             
+                             Applying                                           
+                           auth.0012_alter_user_first_name_max_lengt            
+                           h... OK                                              
+                             Applying database.0001_khojuser... OK              
+                             Applying admin.0001_initial... OK                  
+                             Applying                                           
+                           admin.0002_logentry_remove_auto_add... OK            
+                             Applying                                           
+                           admin.0003_logentry_add_action_flag_choic            
+                           es... OK                                             
+                             Applying database.0002_googleuser... OK            
+                             Applying                                           
+                           database.0003_vector_extension... OK                 
+                             Applying                                           
+                           database.0004_content_types_and_more...              
+                           OK                                                   
+                             Applying                                           
+                           database.0005_embeddings_corpus_id... OK             
+                             Applying                                           
+                           database.0006_embeddingsdates... OK                  
+                             Applying                                           
+                           database.0007_add_conversation... OK                 
+                             Applying                                           
+                           database.0008_alter_conversation_conversa            
+                           tion_log... OK                                       
+                             Applying database.0009_khojapiuser...              
+                           OK                                                   
+                             Applying                                           
+                           database.0010_rename_embeddings_entry_and            
+                           _more... OK                                          
+                             Applying                                           
+                           database.0010_chatmodeloptions_and_more..            
+                           . OK                                                 
+                             Applying                                           
+                           database.0011_merge_20231102_0138... OK              
+                             Applying                                           
+                           database.0012_entry_file_source... OK                
+                             Applying database.0013_subscription...             
+                           OK                                                   
+                             Applying                                           
+                           database.0014_alter_googleuser_picture...            
+                           OK                                                   
+                             Applying                                           
+                           database.0015_alter_subscription_user...             
+                           OK                                                   
+                             Applying                                           
+                           database.0016_alter_subscription_renewal_            
+                           date... OK                                           
+                             Applying database.0017_searchmodel...              
+                           OK                                                   
+                             Applying                                           
+                           database.0018_searchmodelconfig_delete_se            
+                           archmodel... OK                                      
+                             Applying                                           
+                           database.0019_alter_googleuser_family_nam            
+                           e_and_more... OK                                     
+                             Applying                                           
+                           database.0020_reflectivequestion... OK               
+                             Applying                                           
+                           database.0021_speechtotextmodeloptions_an            
+                           d_more... OK                                         
+                             Applying                                           
+                           database.0022_texttoimagemodelconfig...              
+                           OK                                                   
+                             Applying                                           
+                           database.0023_usersearchmodelconfig... OK            
+                             Applying                                           
+                           database.0024_alter_entry_embeddings...              
+                           OK                                                   
+                             Applying                                           
+                           database.0025_searchmodelconfig_embedding            
+                           s_inference_endpoint_and_more... OK                  
+                             Applying                                           
+                           database.0026_searchmodelconfig_cross_enc            
+                           oder_inference_endpoint_and_more... OK               
+                             Applying                                           
+                           database.0025_clientapplication_khojuser_            
+                           phone_number_and_more... OK                          
+                             Applying                                           
+                           database.0027_merge_20240118_1324... OK              
+                             Applying                                           
+                           database.0028_khojuser_verified_phone_num            
+                           ber... OK                                            
+                             Applying database.0029_userrequests...             
+                           OK                                                   
+                             Applying                                           
+                           database.0030_conversation_slug_and_title            
+                           ... OK                                               
+                             Applying                                           
+                           database.0031_alter_googleuser_locale...             
+                           OK                                                   
+                             Applying                                           
+                           database.0031_agent_conversation_agent...            
+                           OK                                                   
+                             Applying                                           
+                           database.0032_merge_20240322_0427... OK              
+                             Applying                                           
+                           database.0033_rename_tuning_agent_persona            
+                           lity... OK                                           
+                             Applying                                           
+                           database.0034_alter_chatmodeloptions_chat            
+                           _model... OK                                         
+                             Applying database.0035_processlock...              
+                           OK                                                   
+                             Applying                                           
+                           database.0036_delete_offlinechatprocessor            
+                           conversationconfig... OK                             
+                             Applying                                           
+                           database.0037_searchmodelconfig_bi_encode            
+                           r_docs_encode_config_and_more... OK                  
+                             Applying                                           
+                           database.0036_alter_processlock_name...              
+                           OK                                                   
+                             Applying                                           
+                           database.0038_merge_20240426_1640... OK              
+                             Applying                                           
+                           database.0037_chatmodeloptions_openai_con            
+                           fig_and_more... OK                                   
+                             Applying                                           
+                           database.0038_merge_20240425_0857... OK              
+                             Applying                                           
+                           database.0039_merge_20240501_0301... OK              
+                             Applying                                           
+                           database.0036_publicconversation... OK               
+                             Applying                                           
+                           database.0040_merge_20240504_1010... OK              
+                             Applying                                           
+                           database.0040_alter_processlock_name...              
+                           OK                                                   
+                             Applying                                           
+                           database.0041_merge_20240505_1234... OK              
+                             Applying                                           
+                           database.0042_serverchatsettings... OK               
+                             Applying                                           
+                           database.0043_alter_chatmodeloptions_mode            
+                           l_type... OK                                         
+                             Applying                                           
+                           database.0044_conversation_file_filters..            
+                           . OK                                                 
+                             Applying database.0045_fileobject... OK            
+                             Applying                                           
+                           database.0046_khojuser_email_verification            
+                           _code_and_more... OK                                 
+                             Applying                                           
+                           database.0047_alter_entry_file_type... OK            
+                             Applying                                           
+                           database.0048_voicemodeloption_uservoicem            
+                           odelconfig... OK                                     
+                             Applying database.0049_datastore... OK             
+                             Applying                                           
+                           database.0050_alter_processlock_name...              
+                           OK                                                   
+                             Applying                                           
+                           database.0049_texttoimagemodelconfig_api_            
+                           key_and_more... OK                                   
+                             Applying                                           
+                           database.0051_merge_20240702_1220... OK              
+                             Applying                                           
+                           database.0052_alter_searchmodelconfig_bi_            
+                           encoder_docs_encode_config_and_more... OK            
+                             Applying                                           
+                           database.0053_agent_style_color_agent_sty            
+                           le_icon... OK                                        
+                             Applying                                           
+                           database.0054_alter_agent_style_color...             
+                           OK                                                   
+                             Applying                                           
+                           database.0055_alter_agent_style_icon...              
+                           OK                                                   
+                             Applying                                           
+                           database.0056_searchmodelconfig_cross_enc            
+                           oder_model_config... OK                              
+                             Applying                                           
+                           database.0057_remove_serverchatsettings_d            
+                           efault_model_and_more... OK                          
+                             Applying                                           
+                           database.0058_alter_chatmodeloptions_chat            
+                           _model... OK                                         
+                             Applying                                           
+                           database.0059_searchmodelconfig_bi_encode            
+                           r_confidence_threshold... OK                         
+                             Applying                                           
+                           database.0056_chatmodeloptions_vision_ena            
+                           bled... OK                                           
+                             Applying                                           
+                           database.0057_merge_20240816_1409... OK              
+                             Applying                                           
+                           database.0060_merge_20240905_1828... OK              
+                             Applying                                           
+                           database.0061_alter_texttoimagemodelconfi            
+                           g_model_type... OK                                   
+                             Applying                                           
+                           database.0061_alter_chatmodeloptions_mode            
+                           l_type... OK                                         
+                             Applying                                           
+                           database.0062_merge_20240913_0222... OK              
+                             Applying                                           
+                           database.0063_conversation_temp_id... OK             
+                             Applying                                           
+                           database.0064_remove_conversation_temp_id            
+                           _alter_conversation_id... OK                         
+                             Applying                                           
+                           database.0065_remove_agent_avatar_remove_            
+                           agent_public_and_more... OK                          
+                             Applying                                           
+                           database.0066_remove_agent_tools_agent_in            
+                           put_tools_and_more... OK                             
+                             Applying                                           
+                           database.0067_alter_agent_style_icon...              
+                           OK                                                   
+                             Applying                                           
+                           database.0068_alter_agent_output_modes...            
+                           OK                                                   
+                             Applying                                           
+                           database.0069_webscraper_serverchatsettin            
+                           gs_web_scraper... OK                                 
+                             Applying                                           
+                           database.0070_alter_agent_input_tools_alt            
+                           er_agent_output_modes... OK                          
+                             Applying                                           
+                           database.0071_subscription_enabled_trial_            
+                           at_and_more... OK                                    
+                             Applying                                           
+                           database.0072_entry_search_model... OK               
+                             Applying                                           
+                           database.0073_delete_usersearchmodelconfi            
+                           g... OK                                              
+                             Applying                                           
+                           database.0074_alter_conversation_title...            
+                           OK                                                   
+                             Applying                                           
+                           database.0075_migrate_generated_assets_an            
+                           d_validate... OK                                     
+                             Applying                                           
+                           database.0076_rename_openaiprocessorconve            
+                           rsationconfig_aimodelapi_and_more... OK              
+                             Applying                                           
+                           database.0077_chatmodel_alter_agent_chat_            
+                           model_and_more... OK                                 
+                             Applying                                           
+                           database.0078_khojuser_email_verification            
+                           _code_expiry... OK                                   
+                             Applying                                           
+                           database.0079_searchmodelconfig_embedding            
+                           s_inference_endpoint_type... OK                      
+                             Applying                                           
+                           database.0080_speechtotextmodeloptions_ai            
+                           _model_api... OK                                     
+                             Applying                                           
+                           database.0079_entry_file_object... OK                
+                             Applying                                           
+                           database.0081_merge_20250120_1633... OK              
+                             Applying                                           
+                           database.0081_agent_is_hidden_chatmodel_d            
+                           escription_and_more... OK                            
+                             Applying                                           
+                           database.0082_merge_20250121_1842... OK              
+                             Applying                                           
+                           database.0083_alter_agent_output_modes_al            
+                           ter_agent_personality_and_more... OK                 
+                             Applying                                           
+                           database.0084_alter_agent_input_tools...             
+                           OK                                                   
+                             Applying                                           
+                           database.0085_alter_agent_output_modes...            
+                           OK                                                   
+                             Applying                                           
+                           database.0086_alter_texttoimagemodelconfi            
+                           g_model_type... OK                                   
+                             Applying                                           
+                           database.0087_alter_aimodelapi_api_key...            
+                           OK                                                   
+                             Applying                                           
+                           database.0088_ratelimitrecord... OK                  
+                             Applying                                           
+                           database.0089_chatmodel_price_tier_and_mo            
+                           re... OK                                             
+                             Applying                                           
+                           database.0090_alter_khojuser_uuid... OK              
+                             Applying                                           
+                           database.0091_chatmodel_friendly_name_and            
+                           _more... OK                                          
+                             Applying                                           
+                           django_apscheduler.0001_initial... OK                
+                             Applying                                           
+                           django_apscheduler.0002_auto_20180412_075            
+                           8... OK                                              
+                             Applying                                           
+                           django_apscheduler.0003_auto_20200716_163            
+                           2... OK                                              
+                             Applying                                           
+                           django_apscheduler.0004_auto_20200717_104            
+                           3... OK                                              
+                             Applying                                           
+                           django_apscheduler.0005_migrate_name_to_i            
+                           d... OK                                              
+                             Applying                                           
+                           django_apscheduler.0006_remove_djangojob_            
+                           name... OK                                           
+                             Applying                                           
+                           django_apscheduler.0007_auto_20200717_140            
+                           4... OK                                              
+                             Applying                                           
+                           django_apscheduler.0008_remove_djangojobe            
+                           xecution_started... OK                               
+                             Applying                                           
+                           django_apscheduler.0009_djangojobexecutio            
+                           n_unique_job_executions... OK                        
+                             Applying sessions.0001_initial... OK               
+[12:00:12.613007] INFO     khoj.utils.initialization: 👩‍✈️   initialization.py:28
+                           Setting up admin user. These                         
+                           credentials will allow you to                        
+                           configure your server at                             
+                           /server/admin.                                       
+[12:00:12.815143] INFO     khoj.utils.initialization: 👩‍✈️   initialization.py:39
+                           Created admin user:                                  
+                           admin@jarvis.local                                   
+[12:00:12.817541] INFO     khoj.utils.initialization: 🗣️     initialization.py:42
+                           Configure chat models available                      
+                           to your server. You can always                       
+                           update these at /server/admin                        
+                           using your admin account                             
+Add OpenAI chat models? (y/n): [12:00:12.818777] INFO     khoj: 🌘 Starting Khoj                    main.py:147
+[12:00:12.820668] INFO     khoj: 🔒 Schedule Leader elected          main.py:171
+[12:00:12.825860] INFO     khoj: Started Background Scheduler        main.py:181
+[12:00:13.238435] ERROR    khoj.routers.auth: 🚨 Start Khoj with      auth.py:56
+                           --anonymous-mode flag or to enable                   
+                           authentication:                                      
+                              - Set your RESEND_API_KEY or                      
+                           GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET            
+                           as environment variables                             
+[12:00:13.248785] INFO     khoj.configure: 🔑 Enabled           configure.py:335
+                           Authentication                                       
+[12:00:13.449222] INFO     khoj.configure: Initializing with    configure.py:232
+                           default config.                                      
+[12:01:04.198266] INFO     khoj.database.adapters: No default    __init__.py:796
+                           conversation config found, skipping                  
+                           default agent creation                               
+[12:01:04.199854] INFO     khoj.configure: 📡 Telemetry enabled configure.py:280
+[12:01:04.201129] INFO     khoj: 🌖 Khoj is ready to engage          main.py:220
+[12:01:04.227311] INFO     uvicorn.error: Started server process    server.py:82
+                           [1]                                                  
+[12:01:04.229086] INFO     uvicorn.error: Waiting for application       on.py:48
+                           startup.                                             
+[12:01:04.230882] INFO     uvicorn.error: Application startup complete. on.py:62
+[12:01:04.233893] INFO     uvicorn.error: Uvicorn running on       server.py:214
+                           http://127.0.0.1:42110 (Press CTRL+C to              
+                           quit)                                                
